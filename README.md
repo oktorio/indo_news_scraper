@@ -33,7 +33,7 @@ indo_news_scraper/
 ## ⚙️ Installation
 ```bash
 # Clone this repository
-git clone https://github.com/yourusername/indo-news-scraper.git
+git clone https://github.com/yourusername/indo_news_scraper.git
 cd indo-news-scraper
 
 # Create a virtual environment (recommended)
