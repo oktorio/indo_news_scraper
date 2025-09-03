@@ -1,0 +1,157 @@
+app:
+  db_path: "news.db"
+  timezone: "Asia/Jakarta"
+  scrape_interval_hours: 3
+  run_on_start: true
+  max_items_per_feed: 30
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122 Safari/537.36"
+
+keywords:
+  include:
+    - ojk
+    - perbankan
+    - bank digital
+    - kredit macet
+    - npl
+    - ckpn
+    - fintech
+    - ppatk
+    - apuppt
+    - pencucian uang
+    - suku bunga
+    - rupiah
+    - pasar modal
+    - saham
+    - obligasi
+    - deposito
+    - tabungan
+    - giro
+    - kartu kredit
+  exclude:
+    - lowongan
+    - horoskop
+    - gosip
+    - selebriti
+    - olahraga
+
+feeds:
+  - "https://finance.detik.com/rss"
+  - "https://www.cnnindonesia.com/ekonomi/rss"
+  - "https://www.cnbcindonesia.com/news/rss"
+  - "https://www.antaranews.com/rss/terkini.xml"
+  - "https://katadata.co.id/rss"
+  - "https://ekonomi.bisnis.com/rss"
+  - "https://finansial.bisnis.com/rss"
+  - "https://market.bisnis.com/rss"
+  - "https://investor.id/rss"
+  - "https://www.beritasatu.com/ekonomi/rss"
+
+filters:
+  min_score: 2
+  require_groups:
+    - finance_terms
+    - finance_entities
+  allow_domains:
+    - cnbcindonesia.com
+    - katadata.co.id
+    - bisnis.com
+    - investor.id
+    - beritasatu.com
+    - detik.com
+    - cnnindonesia.com
+    - antaranews.com
+  domain_path_allow:
+    detik.com:
+      - /finance
+    cnnindonesia.com:
+      - /ekonomi
+    cnbcindonesia.com:
+      - /market
+      - /news
+    bisnis.com:
+      - /ekonomi
+      - /finansial
+      - /market
+    katadata.co.id:
+      - /keuangan
+      - /pasar-modal
+      - /makro
+    antaranews.com:
+      - /ekonomi
+  hard_exclude:
+    - selebriti
+    - artis
+    - gosip
+    - kuliner
+    - wisata
+    - travel
+    - kriminal
+    - kecelakaan
+    - olahraga
+
+gazetteers:
+  finance_terms:
+    - perbankan
+    - bank digital
+    - dpk
+    - kredit macet
+    - npl
+    - ckpn
+    - suku bunga
+    - bi rate
+    - bi7drr
+    - inflasi
+    - kurs
+    - rupiah
+    - pasar modal
+    - saham
+    - ipo
+    - rights issue
+    - obligasi
+    - sbn
+    - reksadana
+    - dividen
+    - pembiayaan
+    - likuiditas
+    - laba
+    - rugi
+    - fraud
+    - apuppt
+    - pencucian uang
+    - ppatk
+    - qris
+    - kartu kredit
+    - deposito
+    - tabungan
+    - giro
+  finance_entities:
+    - ojk
+    - bank indonesia
+    - lps
+    - bri
+    - bni
+    - mandiri
+    - btn
+    - bca
+    - bsi
+    - ocbc nisp
+    - cimb niaga
+    - danamon
+    - permata
+    - panin
+    - uob
+    - hsbc
+    - standard chartered
+    - bukopin
+    - mega
+    - maybank
+    - jago
+    - seabank
+    - blu
+    - bank neo
+    - bnc
+    - akulaku
+    - allobank
+    - bank jatim
+    - bank jabar
+    - bank dki

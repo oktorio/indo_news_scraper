@@ -1,0 +1,97 @@
+2025-09-03 13:21:25,390 INFO Ambil feed: https://news.detik.com/rss
+2025-09-03 13:21:25,966 INFO Ambil feed: https://finance.detik.com/rss
+2025-09-03 13:21:26,178 INFO Ambil feed: https://www.cnnindonesia.com/nasional/rss
+2025-09-03 13:21:26,451 INFO Ambil feed: https://www.cnnindonesia.com/ekonomi/rss
+2025-09-03 13:21:26,639 INFO Ambil feed: https://www.cnbcindonesia.com/news/rss
+2025-09-03 13:21:26,961 INFO Ambil feed: https://www.antaranews.com/rss/terkini.xml
+2025-09-03 13:21:27,085 INFO Ambil feed: https://www.tempo.co/rss/terkini
+2025-09-03 13:21:27,311 WARNING Gagal fetch https://www.tempo.co/rss/terkini: 403 Client Error: Forbidden for url: https://www.tempo.co/rss/terkini
+2025-09-03 13:21:27,312 INFO Ambil feed: https://katadata.co.id/rss
+2025-09-03 13:21:27,931 INFO Tersimpan: 2 item baru
+2025-09-03 13:21:27,932 INFO Menjadwalkan scraping tiap 3.0 jam.
+2025-09-03 13:21:27,932 INFO Log juga tersimpan di scraper.log
+2025-09-03 13:21:54,237 INFO Dihentikan oleh user.
+2025-09-03 13:22:05,737 INFO Ambil feed: https://news.detik.com/rss
+2025-09-03 13:22:06,076 INFO Ambil feed: https://finance.detik.com/rss
+2025-09-03 13:22:06,295 INFO Ambil feed: https://www.cnnindonesia.com/nasional/rss
+2025-09-03 13:22:06,624 INFO Ambil feed: https://www.cnnindonesia.com/ekonomi/rss
+2025-09-03 13:22:06,827 INFO Ambil feed: https://www.cnbcindonesia.com/news/rss
+2025-09-03 13:22:07,008 INFO Ambil feed: https://www.antaranews.com/rss/terkini.xml
+2025-09-03 13:22:07,106 INFO Ambil feed: https://www.tempo.co/rss/terkini
+2025-09-03 13:22:07,209 WARNING Gagal fetch https://www.tempo.co/rss/terkini: 403 Client Error: Forbidden for url: https://www.tempo.co/rss/terkini
+2025-09-03 13:22:07,210 INFO Ambil feed: https://katadata.co.id/rss
+2025-09-03 13:22:07,448 INFO Tersimpan: 0 item baru
+2025-09-03 13:29:50,696 INFO Ambil feed: https://news.detik.com/rss
+2025-09-03 13:29:50,968 INFO Ambil feed: https://finance.detik.com/rss
+2025-09-03 13:29:51,161 INFO Ambil feed: https://www.cnnindonesia.com/nasional/rss
+2025-09-03 13:29:51,561 INFO Ambil feed: https://www.cnnindonesia.com/ekonomi/rss
+2025-09-03 13:29:51,827 INFO Ambil feed: https://www.cnbcindonesia.com/news/rss
+2025-09-03 13:29:52,124 INFO Ambil feed: https://www.antaranews.com/rss/terkini.xml
+2025-09-03 13:29:52,284 INFO Ambil feed: https://www.tempo.co/rss/terkini
+2025-09-03 13:29:52,466 WARNING Gagal fetch https://www.tempo.co/rss/terkini: 403 Client Error: Forbidden for url: https://www.tempo.co/rss/terkini
+2025-09-03 13:29:52,467 INFO Ambil feed: https://katadata.co.id/rss
+2025-09-03 13:29:52,780 INFO Ambil feed: https://www.republika.co.id/rss
+2025-09-03 13:29:52,995 INFO Ambil feed: https://republika.co.id/rss/ekonomi
+2025-09-03 13:29:53,207 INFO Ambil feed: https://www.merdeka.com/feed/
+2025-09-03 13:29:53,491 INFO Ambil feed: https://www.liputan6.com/rss
+2025-09-03 13:29:53,635 WARNING Gagal fetch https://www.liputan6.com/rss: 404 Client Error: Not Found for url: https://www.liputan6.com/rss
+2025-09-03 13:29:53,636 INFO Ambil feed: https://www.liputan6.com/indeks?type=finance&format=rss
+2025-09-03 13:29:54,007 INFO Ambil feed: https://bisnis.tempo.co/rss
+2025-09-03 13:29:54,657 INFO Ambil feed: https://ekonomi.bisnis.com/rss
+2025-09-03 13:29:54,814 WARNING Gagal fetch https://ekonomi.bisnis.com/rss: 404 Client Error: Not Found for url: https://ekonomi.bisnis.com/rss
+2025-09-03 13:29:54,815 INFO Ambil feed: https://finansial.bisnis.com/rss
+2025-09-03 13:29:54,959 WARNING Gagal fetch https://finansial.bisnis.com/rss: 404 Client Error: Not Found for url: https://finansial.bisnis.com/rss
+2025-09-03 13:29:54,961 INFO Ambil feed: https://market.bisnis.com/rss
+2025-09-03 13:29:55,122 WARNING Gagal fetch https://market.bisnis.com/rss: 404 Client Error: Not Found for url: https://market.bisnis.com/rss
+2025-09-03 13:29:55,122 INFO Ambil feed: https://www.idntimes.com/rss/finance
+2025-09-03 13:29:55,542 WARNING Gagal fetch https://www.idntimes.com/rss/finance: 404 Client Error: Not Found for url: https://www.idntimes.com/rss/finance
+2025-09-03 13:29:55,543 INFO Ambil feed: https://www.validnews.id/rss
+2025-09-03 13:29:55,846 WARNING Gagal fetch https://www.validnews.id/rss: 404 Client Error: Not Found for url: https://validnews.id/rss
+2025-09-03 13:29:55,847 INFO Ambil feed: https://investor.id/rss
+2025-09-03 13:29:56,238 WARNING Gagal fetch https://investor.id/rss: 404 Client Error: Not Found for url: https://investor.id/rss
+2025-09-03 13:29:56,239 INFO Ambil feed: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:29:56,738 WARNING Gagal fetch https://www.beritasatu.com/ekonomi/rss: 404 Client Error: Not Found for url: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:29:56,739 INFO Ambil feed: https://www.tribunnews.com/rss
+2025-09-03 13:29:56,978 INFO Ambil feed: https://www.suara.com/rss/finance
+2025-09-03 13:29:57,267 WARNING Gagal fetch https://www.suara.com/rss/finance: 404 Client Error: Not Found for url: https://www.suara.com/konten-dialihkan
+2025-09-03 13:29:57,268 INFO Ambil feed: https://www.reuters.com/finance/rss
+2025-09-03 13:29:57,628 WARNING Gagal fetch https://www.reuters.com/finance/rss: 401 Client Error: HTTP Forbidden for url: https://www.reuters.com/finance/rss
+2025-09-03 13:29:57,628 INFO Ambil feed: https://www.bloomberg.com/feed/podcast.xml
+2025-09-03 13:29:58,146 WARNING Gagal fetch https://www.bloomberg.com/feed/podcast.xml: 403 Client Error: Forbidden for url: https://www.bloomberg.com/feed/podcast.xml
+2025-09-03 13:29:58,156 INFO Ambil feed: https://www.thejakartapost.com/rss
+2025-09-03 13:29:58,506 WARNING Gagal fetch https://www.thejakartapost.com/rss: 404 Client Error: Not Found for url: https://www.thejakartapost.com/rss
+2025-09-03 13:29:58,551 INFO Tersimpan: 111 item baru
+2025-09-03 13:42:59,170 INFO Ambil feed: https://finance.detik.com/rss
+2025-09-03 13:42:59,478 INFO Ambil feed: https://www.cnnindonesia.com/ekonomi/rss
+2025-09-03 13:42:59,993 INFO MATCH [neutral|cnnindonesia.com] Pernyataan Lengkap BI Borong SBN Rp200 T Ongkosi Asta Cita Prabowo
+2025-09-03 13:43:00,018 INFO Ambil feed: https://www.cnbcindonesia.com/news/rss
+2025-09-03 13:43:00,333 INFO Ambil feed: https://www.antaranews.com/rss/terkini.xml
+2025-09-03 13:43:00,507 INFO Ambil feed: https://katadata.co.id/rss
+2025-09-03 13:43:00,705 INFO Ambil feed: https://ekonomi.bisnis.com/rss
+2025-09-03 13:43:00,850 WARNING Gagal fetch https://ekonomi.bisnis.com/rss: 404 Client Error: Not Found for url: https://ekonomi.bisnis.com/rss
+2025-09-03 13:43:00,850 INFO Ambil feed: https://finansial.bisnis.com/rss
+2025-09-03 13:43:01,835 WARNING Gagal fetch https://finansial.bisnis.com/rss: 404 Client Error: Not Found for url: https://finansial.bisnis.com/rss
+2025-09-03 13:43:01,837 INFO Ambil feed: https://market.bisnis.com/rss
+2025-09-03 13:43:02,111 WARNING Gagal fetch https://market.bisnis.com/rss: 404 Client Error: Not Found for url: https://market.bisnis.com/rss
+2025-09-03 13:43:02,112 INFO Ambil feed: https://investor.id/rss
+2025-09-03 13:43:02,344 WARNING Gagal fetch https://investor.id/rss: 404 Client Error: Not Found for url: https://investor.id/rss
+2025-09-03 13:43:02,345 INFO Ambil feed: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:43:02,716 WARNING Gagal fetch https://www.beritasatu.com/ekonomi/rss: 404 Client Error: Not Found for url: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:43:02,762 INFO Tersimpan: 0 item baru
+2025-09-03 13:45:59,153 INFO Ambil feed: https://finance.detik.com/rss
+2025-09-03 13:46:02,564 INFO Ambil feed: https://www.cnnindonesia.com/ekonomi/rss
+2025-09-03 13:46:02,889 INFO MATCH [neutral|cnnindonesia.com] Pernyataan Lengkap BI Borong SBN Rp200 T Ongkosi Asta Cita Prabowo
+2025-09-03 13:46:02,906 INFO Ambil feed: https://www.cnbcindonesia.com/news/rss
+2025-09-03 13:46:03,226 INFO Ambil feed: https://www.antaranews.com/rss/terkini.xml
+2025-09-03 13:46:03,333 INFO Ambil feed: https://katadata.co.id/rss
+2025-09-03 13:46:03,652 INFO Ambil feed: https://ekonomi.bisnis.com/rss
+2025-09-03 13:46:03,793 WARNING Gagal fetch https://ekonomi.bisnis.com/rss: 404 Client Error: Not Found for url: https://ekonomi.bisnis.com/rss
+2025-09-03 13:46:03,794 INFO Ambil feed: https://finansial.bisnis.com/rss
+2025-09-03 13:46:03,929 WARNING Gagal fetch https://finansial.bisnis.com/rss: 404 Client Error: Not Found for url: https://finansial.bisnis.com/rss
+2025-09-03 13:46:03,929 INFO Ambil feed: https://market.bisnis.com/rss
+2025-09-03 13:46:04,070 WARNING Gagal fetch https://market.bisnis.com/rss: 404 Client Error: Not Found for url: https://market.bisnis.com/rss
+2025-09-03 13:46:04,072 INFO Ambil feed: https://investor.id/rss
+2025-09-03 13:46:04,402 WARNING Gagal fetch https://investor.id/rss: 404 Client Error: Not Found for url: https://investor.id/rss
+2025-09-03 13:46:04,403 INFO Ambil feed: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:46:04,806 WARNING Gagal fetch https://www.beritasatu.com/ekonomi/rss: 404 Client Error: Not Found for url: https://www.beritasatu.com/ekonomi/rss
+2025-09-03 13:46:04,851 INFO Tersimpan: 1 item baru
